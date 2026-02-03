@@ -1,0 +1,273 @@
+Marking rubric – Year 2 Labs 2025-26
+Framing and structure: what is the point that is being made?
+Descriptor
+Unclassified
+3rd Class
+Lower 2nd Class
+Upper 2nd Class
+1st Class
+1. Aims
+It is not
+articulated
+what the work
+was aiming to
+achieve.
+Vague aims are provided
+such that success in
+achieving those aims is
+open to interpretation.
+Aims are provided that
+specify a threshold for
+success, but are not
+broken down into
+specific, answerable
+research question(s).
+Specific research question(s)
+are given, but it is not clear
+precisely how the response to
+each of them will be quantified
+in this work.
+The research question(s) are articulated
+in a way which allows them to be
+answered quantitatively.
+Clarity and correctness: Is the point clear throughout and the conclusion justified?
+Descriptor
+Unclassified
+3rd Class
+Lower 2nd Class
+Upper 2nd Class
+1st Class
+2. Concise
+transmission
+of information
+(includes evaluation
+of the abstract)
+Waves:
+double
+weighting
+Almost no
+information is
+provided to
+address the
+aims.
+The structure of the
+account means it is
+difficult to understand
+what was done. E.g.,
+sentences contain relevant
+content but more than one idea;
+sections present disconnected
+information; many repeated or
+irrelevant statements are made.
+The account provides
+sufficient information to
+understand what was
+done, though there
+remains some ambiguity
+(e.g., there are cases when the
+structure of sentences does not
+allow for a precise meaning to be
+conveyed).
+Statements are made
+that are missing
+citations.
+Sufficient information, figures,
+and citations are provided to
+clearly understand what was
+done, such that the
+reader/audience could
+reproduce the work.
++ Only information and figures directly
+relevant to answering the research
+question(s) using the chosen method
+are provided. Other information is given
+by relevant citations to academic
+sources.
+-----
+It is not possible to meet this category if
+the page/time limit is exceeded.
+3. Cohesion
+and physics
+understanding
+There are no
+relevant
+conclusions in
+the conclusions
+section.
+Conclusions do not
+answer the research
+question or aim.
+Either conclusions are
+based on correct physics
+OR conclusions provide
+a quantified response to
+the research questions
+(but not both).
+Conclusions are based on
+correct physics and provide a
+quantified response to the
+research question. Conclusions
+are justified based on the data
+and analysis presented.
+Implications of the uncertainty
+associated with the results on
+the validity of the conclusions
+are considered.
+Conclusions are based on correct
+physics and link back and provide a
+quantified response to the research
+question. Conclusions are consistent
+with all statements made and the
+limitations of the experiment. The size
+of effects/differences and appropriate
+tests of the statistical significance of
+results are considered.
+Methods: why should we believe what is being claimed?
+Descriptor
+Unclassified
+3rd Class
+Lower 2nd Class
+Upper 2nd Class
+1st Class
+4. Justification
+of methods
+used in data
+collection
+(the choice of
+apparatus &
+associated
+parameters)
+The method
+used to collect
+data was not
+described.
+No justification is
+provided for the
+methods used in the
+data collection, or the
+method was used
+because that is what the
+lab script said to do.
+Some effort was given in
+justifying the methods
+used to collect data
+including identification
+of assumptions and
+limitations.
+The choice and development of
+methods to collect data is
+justified by considering
+(correctly) the effect
+assumptions and limitations
+would have on the measured
+data and results.
+The choice of method used to collect
+data is described including how it was
+optimised and any assumptions that can
+be justified correctly based on
+theoretical considerations and/or
+apparatus limitations. At least one
+assumption/choice in the method is
+tested (experimentally or with a
+simulation) to quantify biases it might
+introduce into the conclusions.
+5. Quality of
+data collected
+No data.
+Cannot determine the
+quality of the data.
+Uncertainties are not
+given. E.g., points are not clear
+or captions do not properly label
+the data so it is not clear where
+it has come from or what is
+supposed to be represented.
+Low-quality data: data
+that is under-resolved or
+clearly does not show
+what is being claimed to
+be measured. Some
+quantities are missing
+uncertainties.
+Medium-quality data: some,
+but not all, data meets the
+criteria of high-quality data.
+Uncertainties are provided on
+all measured quantities.
+High-quality data: data that is well-
+resolved given instrument/
+methodological limitations. Plots
+include error bars where appropriate.
+Plots clearly indicate the
+trend/relationship that is being claimed.
+Tables are used appropriately when
+needed.
+6. Justification
+of methods
+used in data
+analysis
+(the choice of
+analysis methods)
+There is no
+description of
+the data
+analysis
+methods.
+No justification is
+provided for why the
+methods for data
+analysis were selected,
+or the method was used
+because that is what the
+lab script said to do.
+Some effort was given in
+justifying the methods
+including identification
+of assumptions and
+potential limitations of
+the approach used.
+The choice and development of
+methods is justified by
+considering (correctly) the
+effect assumptions and
+limitations would have on the
+results.
++ At least one assumption/choice in the
+analysis is tested (experimentally, with
+post-hoc analysis, or with simulations)
+to quantify biases it might introduce
+into the conclusions.
+Depth of Investigation
+Descriptor
+Unclassified
+3rd Class
+Lower 2nd Class
+Upper 2nd Class
+1st Class
+7.
+Independent
+Thought
+There was no
+aim or method
+provided.
+The aim/research
+question and methods
+were low risk.
+The research question
+was low risk and the
+methods included
+details not described in
+the lab script.
+The research question was
+incremental and some of the
+methods used were original.
+The research question was imaginative
+and relevant to gaining a deeper
+understanding of the physical or
+measurement system and the methods
+used were original and fully explained.
+Low risk Research Question (RQ): a question or task given in the lab script.
+Incremental RQ: a question that is an incremental variation from the lab script (e.g., probing an assumption in the lab script).
+Imaginative RQ: a question about (sensible) physics that has rarely been asked before with this.
+Original methods: either includes details that are not described in the lab script, or they are entirely new methods.
+Methods includes both for data collection and for analysis.
